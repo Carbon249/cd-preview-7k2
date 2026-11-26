@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Cardinal Den">
+  <title>Cardinal Den</title>
+  <rect width="120" height="120" fill="#0e1621"/>
+  <circle cx="60" cy="60" r="52" fill="none" stroke="#c9323b" stroke-width="4.5"/>
+  <path d="M79.5 55 L98 62 L79.5 69 A20 20 0 0 1 68 79 C70 90 62 100 48 100 C34 100 26 88 28 72 C29 64 33 58 38 52 C36 40 40 28 48 16 C50 30 58 38 66 41 A20 20 0 0 1 79.5 55 Z"
+        fill="none" stroke="#c9323b" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="68" cy="58" r="3.4" fill="#ffffff"/>
+</svg>

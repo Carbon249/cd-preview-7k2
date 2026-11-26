@@ -1,0 +1,39 @@
+﻿:root {
+  --accent: #c9323b;
+  --accent-dark: #a52830;
+  --on-accent: #ffffff;
+  --ink: #ffffff;
+  --muted: #8a9bb0;
+  --bg: #0e1621;
+  --card: #141d2a;
+  --line: #26334a;
+  --font-body: "Barlow", "Segoe UI", Arial, sans-serif;
+  --font-head: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --font-ui: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --heading-weight: 800;
+  --heading-transform: uppercase;
+  --heading-spacing: .01em;
+  --ui-transform: uppercase;
+  --ui-spacing: .12em;
+  --h1-size: 3.6rem;
+  --h2-size: 2.1rem;
+  --radius: 0px;
+  --btn-radius: 0px;
+  --header-bg: #0b121b;
+  --header-brand: #ffffff;
+  --header-nav: #ffffff;
+  --hero-bg: #0e1621;
+  --hero-ink: #ffffff;
+  --hero-lead: #8a9bb0;
+  --footer-bg: #0b121b;
+  --footer-ink: #8a9bb0;
+  --link: #ff7a82;
+  --logo-light-display: none;
+  --logo-dark-display: block;
+  --eyebrow-display: flex;
+  --ticker-display: block;
+}
+.lead { font-size: 1.2rem; }
+.card, .steps li { border-color: var(--line); }
+.hero-band { border-bottom: 1px solid var(--line); }
+@media (max-width: 700px) { :root { --h1-size: 2.4rem; --h2-size: 1.7rem; } .ticker .wrap span:nth-child(n+3) { display: none; } }

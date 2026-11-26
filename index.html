@@ -1,0 +1,156 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardinal Den | Card Processing Review for Independent Restaurants</title>
+<meta name="description" content="Cardinal Den helps independent restaurant owners review what they pay to accept cards.">
+<link rel="icon" type="image/svg+xml" href="logo-mark-outline.svg">
+<link rel="stylesheet" href="theme.css">
+<style>
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:var(--font-body); color:var(--ink); background:var(--bg); line-height:1.6; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  header { background:var(--header-bg); border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; padding-top:16px; padding-bottom:16px; }
+  .brand { font-family:var(--font-head); font-size:1.3rem; font-weight:700; color:var(--header-brand); letter-spacing:.01em; }
+  .brand { display:block; flex:none; line-height:0; text-decoration:none; }
+  .logo { height:42px; width:auto; }
+  nav a { white-space:nowrap; }
+  header .wrap { gap:24px; }
+  @media (max-width:1000px) { nav a:not(.btn) { display:none; } }
+  .logo-onlight { display:var(--logo-light-display, block); }
+  .logo-ondark { display:var(--logo-dark-display, none); }
+  nav { display:flex; align-items:center; gap:22px; }
+  nav a { font-family:var(--font-ui); font-size:.95rem; color:var(--header-nav); text-decoration:none; text-transform:var(--ui-transform, none); letter-spacing:var(--ui-spacing, normal); }
+  nav a:hover { text-decoration:underline; }
+  .btn { display:inline-block; font-family:var(--font-ui); background:var(--accent); color:var(--on-accent); text-decoration:none; padding:13px 28px; border-radius:var(--btn-radius); font-weight:600; border:2px solid var(--accent); text-transform:var(--ui-transform, none); letter-spacing:var(--ui-spacing, normal); }
+  .btn:hover { background:var(--accent-dark); border-color:var(--accent-dark); }
+  .btn-outline { background:transparent; color:var(--hero-ink); border-color:var(--hero-ink); }
+  .btn-outline:hover { background:var(--hero-ink); color:var(--hero-bg); border-color:var(--hero-ink); }
+  header .btn { padding:8px 20px; }
+  header .btn-outline { color:var(--header-nav); border-color:var(--header-nav); }
+  header .btn-outline:hover { background:var(--header-nav); color:var(--header-bg); }
+  .hero-band { background:var(--hero-bg); color:var(--hero-ink); }
+  .hero { padding:80px 0 72px; max-width:640px; }
+  h1 { font-family:var(--font-head); font-weight:var(--heading-weight); font-size:var(--h1-size, 2.6rem); line-height:1.1; margin:0 0 18px; text-transform:var(--heading-transform, none); letter-spacing:var(--heading-spacing, normal); }
+  .eyebrow { display:var(--eyebrow-display, none); align-items:center; gap:14px; font-family:var(--font-ui); font-size:.85rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); margin:0 0 22px; }
+  .eyebrow::before { content:""; width:44px; height:2px; background:var(--accent); }
+  .ticker { display:var(--ticker-display, none); background:var(--accent); color:#fff; font-family:var(--font-ui); font-weight:700; font-size:.85rem; letter-spacing:.16em; text-transform:uppercase; overflow:hidden; white-space:nowrap; }
+  .ticker .wrap { display:flex; justify-content:space-between; gap:20px; padding-top:14px; padding-bottom:14px; }
+  .ticker span::before { content:"\2726"; margin-right:20px; opacity:.8; }
+  .ticker span:first-child::before { content:""; margin:0; }
+  .lead { font-size:1.15rem; color:var(--hero-lead); margin:0 0 30px; }
+  .cta-row { display:flex; gap:14px; flex-wrap:wrap; }
+  a { color:var(--link); }
+  section { padding:44px 0; border-top:1px solid var(--line); }
+  section:first-of-type { border-top:0; }
+  h2 { font-family:var(--font-head); font-weight:var(--heading-weight); font-size:var(--h2-size, 1.6rem); margin:0 0 16px; text-transform:var(--heading-transform, none); letter-spacing:var(--heading-spacing, normal); }
+  ol, ul { padding-left:22px; }
+  li { margin-bottom:8px; }
+  .steps { display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; padding:0; list-style:none; counter-reset:s; }
+  .steps li { counter-increment:s; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:22px; margin:0; }
+  .steps li::before { content:counter(s); display:block; font-family:var(--font-head); font-weight:700; font-size:1.8rem; color:var(--accent); margin-bottom:6px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:22px 26px; }
+  .ph { background:var(--ph-bg); border:1px dashed var(--ph-line); color:#1d1d1f; padding:2px 6px; border-radius:4px; font-family:Arial, Helvetica, sans-serif; font-size:.85em; }
+  footer { background:var(--footer-bg); color:var(--footer-ink); padding:32px 0 44px; font-family:var(--font-ui); font-size:.9rem; }
+  footer a { color:var(--footer-ink); }
+  footer p { margin:6px 0; }
+  @media (max-width:700px) { .logo { height:34px; } h1 { font-size:1.9rem; } .steps { grid-template-columns:1fr; } nav a:not(.btn) { display:none; } }
+</style>
+<script>
+  // Theme switch for preview.
+  var t = new URLSearchParams(location.search).get('theme');
+  var themes = { regions: 'theme-regions.css' };
+  if (themes[t]) {
+    if (t === 'regions') {
+      var f = document.createElement('link'); f.rel = 'stylesheet';
+      f.href = 'https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700;800&display=swap';
+      document.head.appendChild(f);
+    }
+    var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = themes[t]; document.head.appendChild(l);
+  }
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Cardinal Den, home">
+      <img class="logo logo-onlight" src="logo-lockup-light.svg" alt="Cardinal Den. A second look at card processing.">
+      <img class="logo logo-ondark" src="logo-lockup.svg" alt="Cardinal Den. A second look at card processing.">
+    </a>
+    <nav>
+      <a href="#how">How it works</a>
+      <a href="#privacy">Privacy and unsubscribe</a>
+      <a class="btn btn-outline" href="#contact">Contact us</a>
+      <a class="btn" href="#contact">Request a review</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero-band">
+  <div class="wrap">
+    <div class="hero">
+      <div class="eyebrow">For independent restaurant owners</div>
+      <h1>A second look at what your restaurant pays to accept cards.</h1>
+      <p class="lead">Cardinal Den helps independent restaurant owners review their card processing statements and see where the money goes. The review is free and takes about ten minutes of your time.</p>
+      <div class="cta-row">
+        <a class="btn" href="#contact">Request a statement review</a>
+        <a class="btn btn-outline" href="#how">How it works</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="ticker">
+  <div class="wrap">
+    <span>Free review</span><span>Ten minutes</span><span>No commitment</span><span>Line by line</span><span>Independent restaurants</span>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section id="how">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li>You send one recent processing statement.</li>
+      <li>We break down what you pay now, line by line.</li>
+      <li>You decide whether to talk further. There is no commitment and no pressure.</li>
+    </ol>
+  </section>
+
+  <section id="program">
+    <h2>About the program</h2>
+    <div class="card">
+      <p><span class="ph">To be added</span></p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Reply to the email you received, or write to <a href="mailto:contact@cardinalden.com">contact@cardinalden.com</a>.</p>
+    <p><span class="ph">To be added</span></p>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy and unsubscribe</h2>
+    <p>We contact business owners using publicly available business contact information. We do not sell your information.</p>
+    <p>To stop receiving emails from us, reply to any message with the word "unsubscribe" or write to <a href="mailto:contact@cardinalden.com">contact@cardinalden.com</a>. We remove your address promptly and will not contact you again.</p>
+    <p><span class="ph">To be added</span></p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Cardinal Den</strong></p>
+    <p><span class="ph">To be added</span></p>
+    <p><span class="ph">To be added</span></p>
+    <p>&copy; 2026 Cardinal Den. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

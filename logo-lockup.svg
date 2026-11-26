@@ -1,0 +1,29 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 492 78" role="img" aria-label="CardinalDen. A second look at card processing.">
+  <title>CardinalDen. A second look at card processing.</title>
+  <!-- For dark backgrounds. Transparent background. Letters are drawn as shapes, so no font is needed.
+       Layout: the mark is exactly as tall as the name plus slogan. The slogan spans exactly from the C to the final N. -->
+  <g transform="translate(-1.9,-1.9) scale(0.679)">
+    <circle cx="60" cy="60" r="52" fill="none" stroke="#c9323b" stroke-width="4.5"/>
+    <path d="M79.5 55 L98 62 L79.5 69 A20 20 0 0 1 68 79 C70 90 62 100 48 100 C34 100 26 88 28 72 C29 64 33 58 38 52 C36 40 40 28 48 16 C50 30 58 38 66 41 A20 20 0 0 1 79.5 55 Z"
+          fill="none" stroke="#c9323b" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="68" cy="58" r="3.4" fill="#ffffff"/>
+  </g>
+  <g transform="translate(90,2) scale(1.5)" fill="none" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt">
+    <g stroke="#ffffff">
+      <path d="M17 10 C17 5.5 14 3 10 3 C6 3 3 5.5 3 10 V24 C3 28.5 6 31 10 31 C14 31 17 28.5 17 24"/>
+      <path transform="translate(26,0)" d="M3 34 V11 L8 3 H12 L17 11 V34 M3 22 H17"/>
+      <path transform="translate(52,0)" d="M3 34 V3 H12 C16 3 17 6 17 10 C17 14 16 17 12 17 H3 M11 17 L17 34"/>
+      <path transform="translate(78,0)" d="M3 3 H10 C15 3 17 7 17 12 V22 C17 27 15 31 10 31 H3 Z"/>
+      <path transform="translate(97,0)" d="M10 0 V34"/>
+      <path transform="translate(116,0)" d="M3 34 V0 M17 34 V0 M3 3 L17 31"/>
+      <path transform="translate(142,0)" d="M3 34 V11 L8 3 H12 L17 11 V34 M3 22 H17"/>
+      <path transform="translate(168,0)" d="M3 0 V31 H17"/>
+    </g>
+    <g stroke="#c9323b" transform="translate(194,0)">
+      <path d="M3 3 H10 C15 3 17 7 17 12 V22 C17 27 15 31 10 31 H3 Z"/>
+      <path transform="translate(26,0)" d="M17 3 H3 V31 H17 M3 17 H15"/>
+      <path transform="translate(52,0)" d="M3 34 V0 M17 34 V0 M3 3 L17 31"/>
+    </g>
+  </g>
+  <text id="slogan" x="90" y="75.7" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#8a9bb0" textLength="399.9" lengthAdjust="spacing">A SECOND LOOK AT CARD PROCESSING</text>
+</svg>

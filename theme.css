@@ -1,0 +1,28 @@
+﻿:root {
+  --accent: #9b1c24;
+  --accent-dark: #7d1219;
+  --on-accent: #ffffff;
+  --ink: #1d1d1f;
+  --muted: #5c5c63;
+  --bg: #faf8f5;
+  --card: #ffffff;
+  --line: #e6e1d9;
+  --font-body: Georgia, "Times New Roman", serif;
+  --font-head: Georgia, "Times New Roman", serif;
+  --font-ui: Arial, Helvetica, sans-serif;
+  --heading-weight: 700;
+  --radius: 8px;
+  --btn-radius: 6px;
+  --header-bg: #ffffff;
+  --header-brand: var(--accent);
+  --header-nav: #5c5c63;
+  --hero-bg: var(--bg);
+  --hero-ink: var(--ink);
+  --hero-lead: var(--muted);
+  --footer-bg: #ffffff;
+  --footer-ink: var(--muted);
+  --link: var(--accent);
+  
+  --ph-bg: #fff4cc;
+  --ph-line: #c9a100;
+}
